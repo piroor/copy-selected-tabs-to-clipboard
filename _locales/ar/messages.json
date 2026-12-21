@@ -1,0 +1,322 @@
+{
+  "extensionName": {
+    "message": "نسخ علامات التبويب المحددة إلى الحافظة"
+  },
+  "extensionDescription": {
+    "message": "يتيح نسخ عناوين وروابط علامات التبويب المحددة إلى الحافظة."
+  },
+  "context_copyTab_label": {
+    "message": "نسخ إلى الحافظة (&Y)"
+  },
+  "context_copyTabs_label": {
+    "message": "نسخ إلى الحافظة (&Y)"
+  },
+  "context_copyTree_label": {
+    "message": "نسخ هذه الشجرة إلى الحافظة (&Y)"
+  },
+  "context_copyTreeDescendants_label": {
+    "message": "نسخ التوابع إلى الحافظة (&Y)"
+  },
+  "context_copyAllTabs_label": {
+    "message": "نسخ جميع علامات التبويب إلى الحافظة (&Y)"
+  },
+  "context_clipboard_url_label": {
+    "message": "الرابط (UR&L)"
+  },
+  "context_clipboard_title_and_url_label": {
+    "message": "العنوان والرابط (&T)"
+  },
+  "context_clipboard_html_link_label": {
+    "message": "رابط HTML (&H)"
+  },
+  "context_clipboard_markdown_label": {
+    "message": "&Markdown"
+  },
+  "context_clipboard_markdown_list_label": {
+    "message": "Markdown (قائمة) (&A)"
+  },
+  "context_action_tab_label": {
+    "message": "علامة تبويب واحدة (&I)"
+  },
+  "context_action_tree_label": {
+    "message": "الشجرة كاملة (&T)"
+  },
+  "context_action_descendants_label": {
+    "message": "التوابع (&D)"
+  },
+  "context_action_all_label": {
+    "message": "جميع علامات التبويب (&A)"
+  },
+  "command_copySelectedTabs": {
+    "message": "نسخ علامات التبويب المحددة إلى الحافظة"
+  },
+  "command_copySelectedTabs_title": {
+    "message": "بأي صيغة تريد النسخ؟"
+  },
+  "command_copySelectedTabs_message": {
+    "message": "اختر الصيغة التي تريد نسخ علامات التبويب المحددة بها."
+  },
+  "command_copyTree_title": {
+    "message": "بأي صيغة تريد النسخ؟"
+  },
+  "command_copyTree_message": {
+    "message": "اختر الصيغة التي تريد نسخ هذه الشجرة بها."
+  },
+  "command_copyTreeDescendants_title": {
+    "message": "بأي صيغة تريد النسخ؟"
+  },
+  "command_copyTreeDescendants_message": {
+    "message": "اختر الصيغة التي تريد نسخ علامات التبويب التابعة بها."
+  },
+  "command_copySelectedTabsWithFormat": {
+    "message": "نسخ علامات التبويب المحددة بصيغة: $FORMAT$",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "Plain Text"
+      }
+    }
+  },
+  "command_copySelectedTabsWithFormat_unassigned": {
+    "message": "نسخ علامات التبويب المحددة بصيغة: (غير معيّنة)"
+  },
+  "notification_copied_title": {
+    "message": "تم نسخ علامة التبويب بنجاح.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "notification_copied_message": {
+    "message": "تم نسخ علامة تبويب إلى الحافظة على النحو التالي:\n\n$COPIED$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      },
+      "copied": {
+        "content": "$2",
+        "example": "https://...\nhttp://..."
+      }
+    }
+  },
+  "notification_copied_multiple_title": {
+    "message": "تم نسخ $COUNT$ علامة تبويب بنجاح.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "notification_copied_multiple_message": {
+    "message": "تم نسخ $COUNT$ علامة تبويب إلى الحافظة على النحو التالي:\n\n$COPIED$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      },
+      "copied": {
+        "content": "$2",
+        "example": "https://...\nhttp://..."
+      }
+    }
+  },
+  "notification_failedToCopy_title": {
+    "message": "تعذر نسخ علامات التبويب إلى الحافظة."
+  },
+  "notification_failedToCopy_message": {
+    "message": "حدث خطأ غير متوقع:\n$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Unexpected Error"
+      }
+    }
+  },
+  "error_discarded_author": {
+    "message": "(خطأ: تعذر الحصول على معلومات المؤلف من علامة تبويب مستبعدة)"
+  },
+  "error_discarded_description": {
+    "message": "(خطأ: تعذر الحصول على معلومات الوصف من علامة تبويب مستبعدة)"
+  },
+  "error_discarded_keywords": {
+    "message": "(خطأ: تعذر الحصول على معلومات الكلمات المفتاحية من علامة تبويب مستبعدة)"
+  },
+  "error_unpermitted_author": {
+    "message": "(خطأ: تعذر الحصول على معلومات المؤلف من علامة تبويب غير مصرّح بالوصول إليها)"
+  },
+  "error_unpermitted_description": {
+    "message": "(خطأ: تعذر الحصول على معلومات الوصف من علامة تبويب غير مصرّح بالوصول إليها)"
+  },
+  "error_unpermitted_keywords": {
+    "message": "(خطأ: تعذر الحصول على معلومات الكلمات المفتاحية من علامة تبويب غير مصرّح بالوصول إليها)"
+  },
+  "error_failed_author": {
+    "message": "(خطأ: تعذر الحصول على معلومات المؤلف من محتوى علامة التبويب [$ERROR$])",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Error"
+      }
+    }
+  },
+  "error_failed_description": {
+    "message": "(خطأ: تعذر الحصول على معلومات الوصف من محتوى علامة التبويب [$ERROR$])",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Error"
+      }
+    }
+  },
+  "error_failed_keywords": {
+    "message": "(خطأ: تعذر الحصول على معلومات الكلمات المفتاحية من محتوى علامة التبويب [$ERROR$])",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Error"
+      }
+    }
+  },
+  "config_copyToClipboardFormats_enabled": {
+    "message": "مفعّلة"
+  },
+  "config_copyToClipboardFormats_label": {
+    "message": "التسمية"
+  },
+  "config_copyToClipboardFormats_template": {
+    "message": "صيغة البيانات المنسوخة"
+  },
+  "config_copyToClipboardFormats_add": {
+    "message": "إضافة صيغة جديدة"
+  },
+  "config_copyToClipboardFormats_remove": {
+    "message": "إزالة هذه الصيغة"
+  },
+  "config_copyToClipboardFormats_up": {
+    "message": "نقل لأعلى"
+  },
+  "config_copyToClipboardFormats_down": {
+    "message": "نقل لأسفل"
+  },
+  "config_copyToClipboardFormats_restoreDefaults": {
+    "message": "استعادة الصيغ الافتراضية مع الإبقاء على الصيغ المضافة"
+  },
+  "config_copyToClipboardFormats_accesskey": {
+    "message": "سيصبح أي حرف غير فراغ يلي \"&\" في التسمية (مثل \"L\" في \"&Location\") مفتاح وصول للعنصر."
+  },
+  "config_copyToClipboardFormats_placeholders": {
+    "message": "العناصر النائبة المتاحة للصيغ:\n%URL%=رابط الصفحة،\n%TITLE%=عنوان الصفحة،\n%TREE_INDENT(indenter1, indenter2, ... indenterN)%=مسافة بادئة\n%TAB%=علامة جدولة،\n%EOL%=سطر جديد،\n%CONTAINER_NAME(prefix, suffix)%=اسم الحاوية مع بادئة ولاحقة (مثال: `%CONTAINER_NAME(\"[\", \"]\")%` يُملأ بـ \"[Personal]\" لعلامة تبويب في الحاوية \"Personal\")،\n%GROUP_NAME(prefix, suffix)%=اسم المجموعة أو لونها مع بادئة ولاحقة (مثال: `%GROUP_NAME(\"[\", \"]\")%` يُملأ بـ \"[blue]\" لعلامة تبويب عضو في المجموعة \"blue\")،\n%CONTAINER_URL%=رابط بمخطط \"ext+container:\" (لفتح الروابط الخارجية في حاوية)،\n%PREFIX(...)%=إضافة البادئة المعطاة في البداية،\n%SUFFIX(...)%=إضافة اللاحقة المعطاة في النهاية،\n%DELIMITER(...)%=استخدام السلسلة المعطاة فاصلًا"
+  },
+  "config_copyToClipboardFormats_placeholders_special": {
+    "message": "العناصر النائبة المعتمدة على محتوى الصفحة (يلزم منح الإذن المطلوب):\n%AUTHOR%=اسم المؤلف (محدد في META)،\n%DESCRIPTION%=الوصف (محدد في META)،\n%KEYWORDS%=كلمات البحث المفتاحية (محددة في META)،\n%RT%=النسخ كنص منسّق (ملاحظة: يُحذف هذا العنصر النائب نفسه من النص المنسوخ)"
+  },
+  "config_copyToClipboardFormats_placeholders_replace": {
+    "message": "سيعيد `%REPLACE(\"base text\", \"match pattern regular expression 1\", \"replaced text 1\", \"match pattern regular expression 2\", \"replaced text 2\", ...)%` النص بعد استبدال أجزائه بالتعابير النمطية. \nمثال: \n%REPLACE(\"%URL%\", \"\\?.*$\", \"\")% \n => الرابط بعد إزالة معاملات الاستعلام \n%REPLACE(\"%URL%\", \"^((?!\\w+://([^/]*\\.)?(google\\.com|duckduckgo\\.com)/.*).*)\\?.*$\", \"$$1\")% \n => الرابط بعد إزالة معاملات الاستعلام، باستثناء Google وDuckDuckGo"
+  },
+  "config_copyToClipboardFormats_placeholders_html_safe": {
+    "message": "سيعيد `%HTML_SAFE(...)%` النص بعد تهريب محارفه لـ HTML. مثال:\n%HTML_SAFE(%TITLE%)% => العنوان بعد تهريبه لـ HTML."
+  },
+  "config_copyToClipboardFormats_placeholders_md_safe": {
+    "message": "سيعيد `%MD_SAFE(...)%` و`%MD_LINK_TITLE_SAFE(...)%` النص بعد تهريب محارفه لـ Markdown. مثال:\n[%MD_LINK_TITLE_SAFE(%TITLE%)%](%MD_SAFE(%URL%)%) => رابط بصيغة Markdown."
+  },
+  "config_copyToClipboardFormats_placeholders_any": {
+    "message": "سيعيد `%ANY(...)%` أول قيمة فعّالة من الوسائط المعطاة.\nمثال: \n%ANY(\"%TITLE%\", \"%URL%\")% \n => الرابط إذا كان العنوان فارغًا، وإلا فالعنوان."
+  },
+  "config_howToActivateNativeRichTextCopy_description": {
+    "message": "إذا أردت استخدام أي صيغة نص منسّق بمشكلات أقل، فانتقل إلى \"about:config\" واضبط \"dom.events.asyncClipboard.dataTransfer\" على \"true\"."
+  },
+  "config_examples_before": {
+    "message": "يرجى الاطلاع على "
+  },
+  "config_examples_link": {
+    "message": "أمثلة صيغ النسخ"
+  },
+  "config_examples_link_href": {
+    "message": "https://github.com/piroor/copy-selected-tabs-to-clipboard/blob/trunk/README.md#example-copy-formats"
+  },
+  "config_examples_after": {
+    "message": " لمزيد من الحالات."
+  },
+  "config_contextualIdentitiesPermissionGranted_label": {
+    "message": "السماح بالرجوع إلى معلومات الحاويات"
+  },
+  "config_allUrlsPermissionGranted_label": {
+    "message": "السماح بجمع البيانات من محتوى الصفحات / السماح بنسخ البيانات كنص منسّق"
+  },
+  "config_showContextCommandOnTab_label": {
+    "message": "إظهار عنصر قائمة السياق في قائمة السياق لعلامات التبويب"
+  },
+  "config_showContextCommandOnPage_label": {
+    "message": "إظهار عنصر قائمة السياق في قائمة السياق لمنطقة المحتوى"
+  },
+  "config_clearSelectionAfterCommandInvoked_label": {
+    "message": "مسح التحديد بعد تنفيذ الأمر"
+  },
+  "config_shouldNotifyResult_label": {
+    "message": "إظهار إشعار سطح المكتب عند نجاح النسخ (أو فشله)"
+  },
+  "config_reportErrors_label": {
+    "message": "الإبلاغ عن الأخطاء أثناء العمليات الداخلية في ناتج الحافظة"
+  },
+  "config_modeForNoSelection_caption": {
+    "message": "السلوك عند عدم وجود تحديد متعدد"
+  },
+  "config_modeForNoSelectionTab_caption": {
+    "message": "على علامة تبويب واحدة"
+  },
+  "config_modeForNoSelectionTree_caption": {
+    "message": "على علامة التبويب الأصل في شجرة"
+  },
+  "config_modeForNoSelection_label": {
+    "message": "العملية العادية"
+  },
+  "config_modeForNoSelection_nothing_label": {
+    "message": "(عدم فعل شيء)"
+  },
+  "config_modeForNoSelection_choose_label": {
+    "message": "الاختيار من القائمة دائمًا"
+  },
+  "config_modeForNoSelection_inherit_label": {
+    "message": "السلوك نفسه المختار لعلامات التبويب الفردية"
+  },
+  "config_modeForNoSelection_individualTab_label": {
+    "message": "نسخ علامة التبويب الواحدة"
+  },
+  "config_modeForNoSelection_all_label": {
+    "message": "نسخ جميع علامات التبويب"
+  },
+  "config_modeForNoSelection_tree_label": {
+    "message": "نسخ الشجرة كاملة"
+  },
+  "config_modeForNoSelection_treeDescendants_label": {
+    "message": "نسخ توابع الشجرة"
+  },
+  "config_modeForNoSelectionModified_label": {
+    "message": "النقر الأوسط"
+  },
+  "config_delimiter_caption": {
+    "message": "فاصل العناصر المنسوخة"
+  },
+  "config_delimiter_lineBreak_label": {
+    "message": "سطر جديد"
+  },
+  "config_delimiter_space_label": {
+    "message": "مسافة"
+  },
+  "config_delimiter_tab_label": {
+    "message": "علامة جدولة"
+  },
+  "config_debug_caption": {
+    "message": "التطوير"
+  },
+  "config_debug_label": {
+    "message": "وضع التصحيح"
+  },
+  "config_all_caption": {
+    "message": "جميع الإعدادات"
+  }
+}
