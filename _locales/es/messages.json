@@ -1,0 +1,129 @@
+{
+  "extensionName": { "message": "Copiar pestañas seleccionadas al portapapeles" },
+  "extensionDescription": { "message": "Permite copiar al portapapeles el título y la URL de las pestañas seleccionadas." },
+
+  "context_copyTab_label":                 { "message": "Cop&iar al portapapeles" },
+  "context_copyTabs_label":                { "message": "Cop&iar al portapapeles" },
+  "context_copyTree_label":                { "message": "Cop&iar este árbol al portapapeles" },
+  "context_copyTreeDescendants_label":     { "message": "Cop&iar descendientes al portapapeles" },
+  "context_copyAllTabs_label":             { "message": "Cop&iar todas las pestañas al portapapeles" },
+  "context_clipboard_url_label":           { "message": "&URL" },
+  "context_clipboard_title_and_url_label": { "message": "&Título y URL" },
+  "context_clipboard_html_link_label":     { "message": "Enlace &HTML" },
+  "context_clipboard_markdown_label":      { "message": "&Markdown" },
+  "context_clipboard_markdown_list_label": { "message": "Markdown (&lista)" },
+  "context_action_tab_label":              { "message": "&Pestaña individual" },
+  "context_action_tree_label":             { "message": "Árbol &completo" },
+  "context_action_descendants_label":      { "message": "&Descendientes" },
+  "context_action_all_label":              { "message": "&Todas las pestañas" },
+
+  "command_copySelectedTabs":              { "message": "Copiar pestañas seleccionadas al portapapeles" },
+  "command_copySelectedTabs_title":        { "message": "¿En qué formato copiar?" },
+  "command_copySelectedTabs_message":      { "message": "Elige el formato en el que quieres copiar las pestañas seleccionadas." },
+  "command_copyTree_title":                { "message": "¿En qué formato copiar?" },
+  "command_copyTree_message":              { "message": "Elige el formato en el que quieres copiar este árbol." },
+  "command_copyTreeDescendants_title":     { "message": "¿En qué formato copiar?" },
+  "command_copyTreeDescendants_message":   { "message": "Elige el formato en el que quieres copiar las pestañas descendientes." },
+
+  "command_copySelectedTabsWithFormat":            { "message": "Copiar pestañas seleccionadas como: $FORMAT$",
+    "placeholders": {
+      "format": { "content": "$1", "example": "Plain Text" }
+    }},
+  "command_copySelectedTabsWithFormat_unassigned": { "message": "Copiar pestañas seleccionadas como: (sin asignar)" },
+
+  "notification_copied_title":   { "message": "La pestaña se ha copiado correctamente.",
+    "placeholders": {
+      "count": { "content": "$1", "example": "1" }
+    }},
+  "notification_copied_message": { "message": "Se ha copiado una pestaña al portapapeles como:\n\n$COPIED$",
+    "placeholders": {
+      "count":  { "content": "$1", "example": "1" },
+      "copied": { "content": "$2", "example": "https://...\nhttp://..." }
+    }},
+  "notification_copied_multiple_title":   { "message": "Se han copiado $COUNT$ pestañas correctamente.",
+    "placeholders": {
+      "count": { "content": "$1", "example": "1" }
+    }},
+  "notification_copied_multiple_message": { "message": "Se han copiado $COUNT$ pestañas al portapapeles como:\n\n$COPIED$",
+    "placeholders": {
+      "count":  { "content": "$1", "example": "1" },
+      "copied": { "content": "$2", "example": "https://...\nhttp://..." }
+    }},
+  "notification_failedToCopy_title":   { "message": "No se pudieron copiar las pestañas al portapapeles." },
+  "notification_failedToCopy_message": { "message": "Se produjo un error inesperado:\n$ERROR$",
+    "placeholders": {
+      "error":  { "content": "$1", "example": "Unexpected Error" }
+    }},
+
+  "error_discarded_author":      { "message": "(Error: no se pudo obtener la información del autor de una pestaña descartada)" },
+  "error_discarded_description": { "message": "(Error: no se pudo obtener la información de la descripción de una pestaña descartada)" },
+  "error_discarded_keywords":    { "message": "(Error: no se pudo obtener la información de las palabras clave de una pestaña descartada)" },
+  "error_unpermitted_author":      { "message": "(Error: no se pudo obtener la información del autor de una pestaña sin permiso)" },
+  "error_unpermitted_description": { "message": "(Error: no se pudo obtener la información de la descripción de una pestaña sin permiso)" },
+  "error_unpermitted_keywords":    { "message": "(Error: no se pudo obtener la información de las palabras clave de una pestaña sin permiso)" },
+  "error_failed_author":      { "message": "(Error: no se pudo obtener la información del autor del contenido de la pestaña [$ERROR$])",
+    "placeholders": {
+      "error": { "content": "$1", "example": "Error" }
+    }},
+  "error_failed_description": { "message": "(Error: no se pudo obtener la información de la descripción del contenido de la pestaña [$ERROR$])",
+    "placeholders": {
+      "error": { "content": "$1", "example": "Error" }
+    }},
+  "error_failed_keywords":    { "message": "(Error: no se pudo obtener la información de las palabras clave del contenido de la pestaña [$ERROR$])",
+    "placeholders": {
+      "error": { "content": "$1", "example": "Error" }
+    }},
+
+  "config_copyToClipboardFormats_enabled":  { "message": "Activado" },
+  "config_copyToClipboardFormats_label":    { "message": "Etiqueta" },
+  "config_copyToClipboardFormats_template": { "message": "Formato de los datos copiados" },
+  "config_copyToClipboardFormats_add":      { "message": "Añadir nuevo formato" },
+  "config_copyToClipboardFormats_remove":   { "message": "Eliminar este formato" },
+  "config_copyToClipboardFormats_up":       { "message": "Subir" },
+  "config_copyToClipboardFormats_down":     { "message": "Bajar" },
+  "config_copyToClipboardFormats_restoreDefaults": { "message": "Restaurar los formatos predeterminados conservando los formatos añadidos" },
+  "config_copyToClipboardFormats_accesskey": { "message": "Un carácter que no sea un espacio junto a \"&\" en la etiqueta (por ejemplo \"U\" en \"&Ubicación\") se convertirá en la tecla de acceso del elemento." },
+  "config_copyToClipboardFormats_placeholders": { "message": "Marcadores disponibles para los formatos:\n%URL%=URL de la página,\n%TITLE%=Título de la página,\n%TREE_INDENT(indenter1, indenter2, ... indenterN)%=Sangría\n%TAB%=Tabulación,\n%EOL%=Salto de línea,\n%CONTAINER_NAME(prefix, suffix)%=Nombre del contenedor con prefijo y sufijo (p. ej. `%CONTAINER_NAME(\"[\", \"]\")%` se sustituirá por \"[Personal]\" para una pestaña del contenedor \"Personal\"),\n%GROUP_NAME(prefix, suffix)%=El nombre del grupo o su color, con prefijo y sufijo (p. ej. `%GROUP_NAME(\"[\", \"]\")%` se sustituirá por \"[blue]\" para una pestaña miembro del grupo \"blue\"),\n%CONTAINER_URL%=URL con el esquema \"ext+container:\" (para Open external links in a container),\n%PREFIX(...)%=Añade el prefijo dado al principio,\n%SUFFIX(...)%=Añade el sufijo dado al final,\n%DELIMITER(...)%=Usa la cadena dada como delimitador" },
+  "config_copyToClipboardFormats_placeholders_special": { "message": "Marcadores basados en el contenido de la página (es necesario conceder el permiso requerido):\n%AUTHOR%=Nombre del autor (indicado por META),\n%DESCRIPTION%=Descripción (indicada por META),\n%KEYWORDS%=Palabras clave de búsqueda (indicadas por META),\n%RT%=Copiar como texto enriquecido (Nota: este marcador se elimina del texto copiado)" },
+  "config_copyToClipboardFormats_placeholders_replace": { "message": "`%REPLACE(\"base text\", \"match pattern regular expression 1\", \"replaced text 1\", \"match pattern regular expression 2\", \"replaced text 2\", ...)%` devolverá el texto con las sustituciones realizadas mediante expresiones regulares. \nPor ejemplo: \n%REPLACE(\"%URL%\", \"\\?.*$\", \"\")% \n => URL sin parámetros de consulta \n%REPLACE(\"%URL%\", \"^((?!\\w+://([^/]*\\.)?(google\\.com|duckduckgo\\.com)/.*).*)\\?.*$\", \"$$1\")% \n => URL sin parámetros de consulta, excepto las de Google y DuckDuckGo" },
+  "config_copyToClipboardFormats_placeholders_html_safe": { "message": "`%HTML_SAFE(...)%` devolverá el texto con los caracteres escapados para HTML. Por ejemplo:\n%HTML_SAFE(%TITLE%)% => Título escapado para HTML." },
+  "config_copyToClipboardFormats_placeholders_md_safe": { "message": "`%MD_SAFE(...)%` y `%MD_LINK_TITLE_SAFE(...)%` devolverán el texto con los caracteres escapados para Markdown. Por ejemplo:\n[%MD_LINK_TITLE_SAFE(%TITLE%)%](%MD_SAFE(%URL%)%) => Enlace en Markdown." },
+  "config_copyToClipboardFormats_placeholders_any": { "message": "`%ANY(...)%` devolverá el primer valor efectivo de los argumentos dados.\nPor ejemplo: \n%ANY(\"%TITLE%\", \"%URL%\")% \n => La URL si el título está vacío; en caso contrario, el título." },
+  "config_howToActivateNativeRichTextCopy_description": { "message": "Si quieres usar formatos de texto enriquecido con menos problemas, ve a \"about:config\" y establece \"dom.events.asyncClipboard.dataTransfer\" en \"true\"." },
+
+  "config_examples_before":    { "message": "Consulta los " },
+  "config_examples_link":      { "message": "formatos de copia de ejemplo" },
+  "config_examples_link_href": { "message": "https://github.com/piroor/copy-selected-tabs-to-clipboard/blob/trunk/README.md#example-copy-formats" },
+  "config_examples_after":     { "message": " para ver más casos." },
+
+  "config_contextualIdentitiesPermissionGranted_label": { "message": "Permitir consultar la información de los contenedores" },
+  "config_allUrlsPermissionGranted_label": { "message": "Permitir recopilar datos del contenido de las páginas / Permitir copiar datos como texto enriquecido" },
+
+  "config_showContextCommandOnTab_label": { "message": "Mostrar el elemento en el menú contextual de las pestañas" },
+  "config_showContextCommandOnPage_label": { "message": "Mostrar el elemento en el menú contextual del área de contenido" },
+  "config_clearSelectionAfterCommandInvoked_label": { "message": "Borrar la selección tras ejecutar un comando" },
+  "config_shouldNotifyResult_label": { "message": "Mostrar una notificación de escritorio al copiar correctamente (o si falla)" },
+  "config_reportErrors_label": { "message": "Incluir en el contenido copiado los errores de las operaciones internas" },
+
+  "config_modeForNoSelection_caption":               { "message": "Comportamiento sin selección múltiple" },
+  "config_modeForNoSelectionTab_caption":            { "message": "En una pestaña individual" },
+  "config_modeForNoSelectionTree_caption":           { "message": "En la pestaña padre de un árbol" },
+  "config_modeForNoSelection_label":                 { "message": "Operación normal" },
+  "config_modeForNoSelection_nothing_label":         { "message": "(no hacer nada)" },
+  "config_modeForNoSelection_choose_label":          { "message": "Elegir siempre desde el menú" },
+  "config_modeForNoSelection_inherit_label":         { "message": "Comportarse igual que en las pestañas individuales" },
+  "config_modeForNoSelection_individualTab_label":   { "message": "Copiar pestaña individual" },
+  "config_modeForNoSelection_all_label":             { "message": "Copiar todas las pestañas" },
+  "config_modeForNoSelection_tree_label":            { "message": "Copiar árbol completo" },
+  "config_modeForNoSelection_treeDescendants_label": { "message": "Copiar descendientes del árbol" },
+  "config_modeForNoSelectionModified_label":         { "message": "Clic central" },
+
+  "config_delimiter_caption":         { "message": "Separador de los elementos copiados" },
+  "config_delimiter_lineBreak_label": { "message": "Salto de línea" },
+  "config_delimiter_space_label":     { "message": "Espacio" },
+  "config_delimiter_tab_label":       { "message": "Tabulación" },
+
+  "config_debug_caption": { "message": "Desarrollo" },
+  "config_debug_label": { "message": "Modo de depuración" },
+  "config_all_caption": { "message": "Todas las opciones" }
+}
